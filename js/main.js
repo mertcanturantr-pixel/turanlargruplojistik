@@ -41,7 +41,8 @@
     var un = btn.getAttribute('data-un');
     var name = btn.getAttribute('data-name');
     setPlate(bigPlate, hz, un, animate);
-    bigPlate.setAttribute('aria-label', 'ADR plakası: tehlike numarası ' + hz + ', UN numarası ' + un);
+    bigPlate.classList.toggle('adr--blank', hz === '–');
+    bigPlate.setAttribute('aria-label', hz === '–' ? 'ADR plakası gerekmeyebilir: saf biyodizel genellikle ADR kapsamında değildir' : 'ADR plakası: tehlike tanımlama numarası ' + hz + ', UN numarası ' + un);
     if (boardName.textContent !== name) {
       if (animate && hasGsap && !reduce) {
         gsap.fromTo(boardName, { autoAlpha: 0, y: 14 }, { autoAlpha: 1, y: 0, duration: 0.4, ease: 'power3.out', onStart: function () { boardName.textContent = name; } });

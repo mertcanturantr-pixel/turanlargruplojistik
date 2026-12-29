@@ -135,7 +135,7 @@
             </span>
             <p class="board__name" id="board-name" aria-live="polite">Benzin</p>
             <dl class="board__legend">
-              <dt>Üst</dt><dd>Tehlike kimlik numarası</dd>
+              <dt>Üst</dt><dd>Tehlike tanımlama numarası (Kemler kodu)</dd>
               <dt>Alt</dt><dd>Ürünün UN numarası</dd>
             </dl>
           </div>
@@ -157,16 +157,16 @@
                 </button>
               </li>
               <li class="row">
-                <button class="row__btn" type="button" aria-pressed="false" data-cargo="biyodizel" data-hazard="30" data-un="1202" data-name="Biyodizel">
-                  <span class="adr adr--sm" aria-hidden="true"><span class="adr__row"><span>30</span></span><span class="adr__row"><span>1202</span></span></span>
-                  <span><span class="row__title">Biyodizel</span><span class="row__text">Motorinle harmanlıysa 30 / 1202 ile taşınır; saf biyodizelin sınıfı ürün belgesine göre belirlenir.</span></span>
+                <button class="row__btn" type="button" aria-pressed="false" data-cargo="biyodizel" data-hazard="–" data-un="–" data-name="Biyodizel">
+                  <span class="adr adr--sm adr--blank" aria-hidden="true"><span class="adr__row"><span>–</span></span><span class="adr__row"><span>–</span></span></span>
+                  <span><span class="row__title">Biyodizel</span><span class="row__text">Saf biyodizel (B100) genellikle ADR kapsamında değildir; sınıfı ürünün güvenlik bilgi formuna göre belirlenir. Motorin harmanları (ör. B7) 30 / 1202 ile taşınır.</span></span>
                   <svg class="row__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
                 </button>
               </li>
               <li class="row">
                 <button class="row__btn" type="button" aria-pressed="false" data-cargo="kimyasal" data-hazard="80" data-un="1830" data-name="Kimyasallar">
                   <span class="adr adr--sm" aria-hidden="true"><span class="adr__row"><span>80</span></span><span class="adr__row"><span>1830</span></span></span>
-                  <span><span class="row__title">Kimyasallar</span><span class="row__text">Tanker ve etiket, ürünün güvenlik bilgi formuna göre seçilir. Plakadaki kod örnektir: sülfürik asit.</span></span>
+                  <span><span class="row__title">Kimyasallar</span><span class="row__text">Tanker ve etiket, ürünün güvenlik bilgi formuna göre seçilir. Plakadaki kod örnektir: %51’in üzeri sülfürik asit.</span></span>
                   <svg class="row__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
                 </button>
               </li>

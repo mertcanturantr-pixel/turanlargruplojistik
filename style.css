@@ -211,6 +211,10 @@ h3 { font-size: 1.1875rem; font-weight: 600; letter-spacing: -0.005em; }
 .contact__intro p { color: var(--ink-2); font-size: 1.125rem; max-width: 36ch; }
 .contact__phone { justify-self: start; margin-top: 8px; font-size: clamp(2rem, 2vw + 1.2rem, 2.75rem); font-weight: 500; letter-spacing: -0.02em; text-decoration: none; white-space: nowrap; font-variant-numeric: tabular-nums; border-bottom: 2px solid var(--orange); line-height: 1.2; transition: color 0.2s var(--ease); }
 .contact__phone:hover { color: var(--orange-600); }
+.contact__mail { display: grid; gap: 2px; margin-top: 4px; }
+.contact__mail a { display: inline-flex; align-items: center; min-height: 44px; font-size: 1.0625rem; color: var(--ink-2); text-underline-offset: 4px; overflow-wrap: anywhere; }
+.contact__mail a:hover { color: var(--ink); }
+.footer__bottom a { color: var(--on-navy-2); text-underline-offset: 4px; }
 .offices { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 2px solid var(--navy-800); }
 .office { display: grid; gap: 6px; align-content: start; padding: 28px 24px 8px 0; }
 .office + .office { padding-left: 24px; border-left: 1px solid var(--line); }

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" role="img" aria-label="Turanlar Grup Lojistik">
+  <g fill="none" stroke="#F58220" stroke-width="10" stroke-linecap="butt">
+    <path d="M14 26 L96 76"/><path d="M20 50 L90 94"/><path d="M27 74 L84 111"/><path d="M36 98 L74 123"/>
+    <path d="M206 26 L124 76"/><path d="M200 50 L130 94"/><path d="M193 74 L136 111"/><path d="M184 98 L146 123"/>
+  </g>
+  <path fill="#F26B12" d="M110 50 C124 74 168 118 168 160 A58 58 0 0 1 52 160 C52 118 96 74 110 50 Z"/>
+  <path fill="#FFFFFF" d="M82 118 C96 112 124 110 140 114 L138 124 C128 122 120 122 116 123 L116 182 C116 194 108 200 98 199 L92 198 L93 190 L98 190 C103 190 106 187 106 181 L106 123 C98 123 90 125 84 128 Z"/>
+</svg>
